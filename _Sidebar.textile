@@ -1,2 +1,2 @@
-* "Index":../
+* "Index":.
 * "Textile Cheat Sheet":Textile-Cheat-Sheet
