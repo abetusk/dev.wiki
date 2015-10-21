@@ -1,5 +1,7 @@
 h1. Textile Cheat Sheet
 
+
+
 | Header (h1) | h1. |
 | Header (h2) | h2. |
 | Header (h3) | h3. |
@@ -47,3 +49,5 @@ h3. References
 
 * "Textile Quick Reference":http://redcloth.org/hobix.com/textile/quick.html
 * "A Textile Reference":http://redcloth.org/hobix.com/textile/
+
+h6. ~2015-10-20~
