@@ -16,18 +16,13 @@ h1. Textile Cheat Sheet
 | numbered list | @#@, @##@, ... |
 | block quote | @bq.@ |
 
-|\2.  a |
-| x  | y |
-
-|{width:50%}. a |{width:50%}. b |
-| x | y |
-
 
 h2. Tables
 
 <pre>
-|_. attribute list |<. align left |>. align right|=. center |
-|<>. justify |^. valign top |~. bottom |
+|_. attribute list |_. ...  |
+| val | ue |
+
 
 |\2. spans two cols |
 | col 1 | col 2 |
@@ -36,6 +31,17 @@ h2. Tables
 | b |
 | c |
 </pre>
+
+|_. attribute list |_. ...  |
+| val | ue |
+
+
+|\2. spans two cols |
+| col 1 | col 2 |
+
+|/3. spans 3 rows | a |
+| b |
+| c |
 
 h3. References
 
