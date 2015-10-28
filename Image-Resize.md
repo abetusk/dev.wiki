@@ -24,6 +24,9 @@ Instead, use the `scale` command:
 $ convert tree_anim_inp.gif -scale 400% tree_anim_out.gif
 ```
 
+![Clean scaled up animated gif](https://raw.githubusercontent.com/abetusk/dev/master/2015-10-27/tree_anim_out.gif)
+
+
 ### Reference
 
 * [ImageMagick resize without interpolation](http://stackoverflow.com/questions/32485277/imagemagick-resize-without-interpolation)
@@ -38,3 +41,5 @@ Save as a `.gif` file extension.  When exporting, there will be an option to sav
 ![Save as animated Gif in Gimp](https://raw.githubusercontent.com/abetusk/dev/master/2015-10-27/save_anim_gimp.png)
 
 Check it and you should have an animated GIF.
+
+###### 2015-10-27
