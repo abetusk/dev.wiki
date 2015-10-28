@@ -1,2 +1,3 @@
 * "Index":./
 * "Textile Cheat Sheet":Textile-Cheat-Sheet
+* "Scaling images, animated GIFs in Gimp":2015-10-27
