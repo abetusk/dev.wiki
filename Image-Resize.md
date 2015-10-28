@@ -28,6 +28,7 @@ $ convert tree_anim_inp.gif -scale 400% tree_anim_out.gif
 
 * [ImageMagick resize without interpolation](http://stackoverflow.com/questions/32485277/imagemagick-resize-without-interpolation)
 
+---
 
 Saving animated GIFs in Gimp
 ---
