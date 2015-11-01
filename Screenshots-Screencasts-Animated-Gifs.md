@@ -69,5 +69,33 @@ $ convert -layers optimize pic*.jpg out.gif
 
 Where `mogrify` alters the image file in place and `-crop` crops the top pixels (to get rid of the tabs and URL if it's a web browser, say).
 
+Sometimes ImageMagick has a lot of issues when trying to create an animated Gif, especially if there are many frames.  Instead, you can use `ffmpeg` directly (see [SO](http://superuser.com/a/893031)):
+
+```bash
+$ palette="/tmp/palette.png"
+$ filters="fps=15,scale=320:-1:flags=lanczos"
+$ ffmpeg -i input.mp4 -vf "$filters,palettegen" -y $palette
+$ ffmpeg -i input.mp4 -i $palette -lavfi "$filters [x]; [x][1:v] paletteuse" -y output.gif
+```
+
+`ffmpeg` can apparently also directly create (large) animated Gifs:
+
+```bash
+$ ffmpeg -i input.mp4 large_output.gif
+```
+
+To reduce the `large_output.gif`, `gifsicle` can be used:
+
+```bash
+$ gifsicle -O1 --loop large_output.gif > slim_output.gif
+```
+
+though `gifsicle` looks to have some problems compressing well.
+
+**recommended workflow**
+
+* capture with `kazam`
+* use the above script to convert from `.mp4` to animated Gif with `ffmpeg`
+
 ###### 2015-11-01
 
