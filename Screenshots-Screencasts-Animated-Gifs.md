@@ -92,6 +92,15 @@ $ gifsicle -O1 --loop large_output.gif > slim_output.gif
 
 though `gifsicle` looks to have some problems compressing well.
 
+To take a sub range of pictures from `gifsicle`, you can do something like:
+
+```bash
+$ gifsicle -U inp.gif '#50-73' > out50-73.gif
+```
+
+Where the `#` specifies the frame range and the `-U` (unoptimize) option is needed to get rid of artifacts that appear to happen when selecting from a mid range of frames.
+
+
 **recommended workflow**
 
 * capture with `kazam`
