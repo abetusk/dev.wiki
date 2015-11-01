@@ -55,3 +55,6 @@ Once the `out{1..10}.png` files are created, coalesce them into an animated Gif:
 ```bash
 $ convert -delay 1 -layers optimize out*.png anim.gif
 ```
+
+###### 2015-11-01
+
