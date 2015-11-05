@@ -2,3 +2,4 @@
 * "Textile Cheat Sheet":Textile-Cheat-Sheet
 * "Scaling images, animated GIFs in Gimp":Image-Resize
 * "Screenshots, Screencats, Animted GIFS":Screenshots-Screencasts-Animated-Gifs
+* "ffmpeg Notes":ffmpeg-notes
