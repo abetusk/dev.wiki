@@ -3,3 +3,4 @@ h1. dev
 * "Textile Cheat Sheet":Textile-Cheat-Sheet
 * "Scaling images, animated GIFs in Gimp":Image-Resize
 * "Screenshots, Screencasts, Animated Gifs":Screenshots-Screencasts-Animated-Gifs
+* "ffmpeg Notes":ffmpeg-notes
