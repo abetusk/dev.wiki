@@ -1,5 +1,4 @@
-Remove highlights from less search
----
+### Remove highlights from less search
 
 `ESC` `u`
 
