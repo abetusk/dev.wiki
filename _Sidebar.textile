@@ -3,3 +3,4 @@
 * "Scaling images, animated GIFs in Gimp":Image-Resize
 * "Screenshots, Screencats, Animted GIFS":Screenshots-Screencasts-Animated-Gifs
 * "ffmpeg Notes":ffmpeg-notes
+* "Lattice reduction":lattice-reduction
