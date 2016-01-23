@@ -2,3 +2,59 @@
 
 `ESC` `u`
 
+
+### Read lines in a bash script
+
+http://stackoverflow.com/questions/10929453/bash-scripting-read-file-line-by-line
+
+```bash
+#!/bin/bash
+while IFS='' read -r line || [[ -n "$line" ]]; do
+    echo $line
+done < <( echo -e "this small script\nreads multiple\n lines" )
+```
+
+> IFS='' (or IFS=) prevents leading/trailing whitespace from being trimmed.
+> -r prevents backslash escapes from being interpreted.
+> || [[ -n $line ]] prevents the last line from being ignored if it doesn't end with a \n (since read returns a non-zero exit code when it encounters EOF).
+
+
+sometimes you can just get away with this:
+
+```bash
+#!/bin/bash
+while read line ; do
+  echo $line
+done < <( echo -e "this small script\nreads multiple\n lines" )
+```
+
+### Diff two streams
+
+```bash
+diff <( echo -e "stream\na" ) <( echo -e "stream\nb" )
+```
+
+### Find all files ending in `.md` and do an `ls -l`
+
+```bash
+find . -type f -name '*.md' -exec ls -l {} \;
+```
+
+### Put pairs of lines on their own line
+
+```bash
+echo -e 'a\nb\nc\nd\ne\nf' | paste - - | tr '\t' ' '
+```
+
+### Differences, overlaps in two files
+
+```bash
+$ comm <( echo -e 'c\na\nb\nd' | sort ) <( echo -e 'e\nb\nd' | sort )
+a
+                b
+c
+                d
+        e
+```
+
+###### 2016-01-23
