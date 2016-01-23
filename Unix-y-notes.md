@@ -7,7 +7,7 @@
 By default, gzip keeps timestamp information for the file you're compressing.  This is problematic when you want reproducibility.
 
 ```bash
-gzip -n inp.txt
+$ gzip -n inp.txt
 ```
 
 This will create a file `inp.txt.gz` that, when uncompressed, will create a file with the current system timestamp.
@@ -42,19 +42,26 @@ done < <( echo -e "this small script\nreads multiple\n lines" )
 ### Diff two streams
 
 ```bash
-diff <( echo -e "stream\na" ) <( echo -e "stream\nb" )
+$ diff <( echo -e "stream\na" ) <( echo -e "stream\nb" )
+2c2
+< a
+---
+> b
 ```
 
 ### Find all files ending in `.md` and do an `ls -l`
 
 ```bash
-find . -type f -name '*.md' -exec ls -l {} \;
+$ find . -type f -name '*.md' -exec ls -l {} \;
 ```
 
 ### Put pairs of lines on their own line
 
 ```bash
-echo -e 'a\nb\nc\nd\ne\nf' | paste - - | tr '\t' ' '
+$ echo -e 'a\nb\nc\nd\ne\nf' | paste - - | tr '\t' ' '
+a b
+c d
+e f
 ```
 
 ### Differences, overlaps in two files
