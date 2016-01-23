@@ -5,3 +5,4 @@ h1. dev
 * "Screenshots, Screencasts, Animated Gifs":Screenshots-Screencasts-Animated-Gifs
 * "ffmpeg Notes":ffmpeg-notes
 * "Unix-y Notes":Unix-y-notes
+* "Lattice Reduction Notes":lattice-reduction
