@@ -75,4 +75,15 @@ c
         e
 ```
 
+### Print formatted columns
+
+```bash
+$ echo -e "column_0\tcol1\na\tbbbb\n"
+column_0        col1
+a       bbbb
+$ echo -e "column_0\tcol1\na\tbbbb\n" | column -t
+column_0  col1
+a         bbbb
+```
+
 ###### 2016-01-23
