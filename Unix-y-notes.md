@@ -86,4 +86,11 @@ column_0  col1
 a         bbbb
 ```
 
+### bgzip
+
+```bash
+$ bgzip -i inp.txt
+$ bgzip --stdout --offset 100 --size 32 inp.txt.gz
+```
+
 ###### 2016-01-23
