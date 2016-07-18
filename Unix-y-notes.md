@@ -93,4 +93,27 @@ $ bgzip -i inp.txt
 $ bgzip --stdout --offset 100 --size 32 inp.txt.gz
 ```
 
+### parallel
+
+```bash
+function process {
+  z=$1
+  echo $z
+}
+export -f process
+
+echo -e 'cats\nsloths\nkoalas' | parallel --max-procs 5 process {}
+```
+
+### xargs (parallel)
+
+```bash
+function process {
+  z=$1
+  echo $z
+}
+export -f process
+
+echo -e 'cats\nkoalas\nsloths' | xargs -n 1 -P 5 -I{} bash -c 'process {}'
+```
 ###### 2016-01-23
