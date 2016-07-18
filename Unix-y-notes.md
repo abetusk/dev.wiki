@@ -96,6 +96,7 @@ $ bgzip --stdout --offset 100 --size 32 inp.txt.gz
 ### parallel
 
 ```bash
+#!/bin/bash
 function process {
   z=$1
   echo $z
@@ -108,6 +109,7 @@ echo -e 'cats\nsloths\nkoalas' | parallel --max-procs 5 process {}
 ### xargs (parallel)
 
 ```bash
+#!/bin/bash
 function process {
   z=$1
   echo $z
