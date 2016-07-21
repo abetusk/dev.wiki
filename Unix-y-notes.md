@@ -103,7 +103,7 @@ function process {
 }
 export -f process
 
-time echo -e '1\n3\n4' | parallel --max-procs 5 process {}
+time echo -e '1\n3\n4' | parallel --max-procs 2 process {}
 ```
 
 ```
@@ -122,13 +122,13 @@ sys	0m0.000s
 sleeping 4
 waking up (4)
 
-real	0m4.002s
+real	0m4.003s
 user	0m0.000s
 sys	0m0.000s
 
-real	0m4.478s
-user	0m0.144s
-sys	0m0.056s
+real	0m5.603s
+user	0m0.140s
+sys	0m0.072s
 ```
 
 ### xargs (parallel)
@@ -141,18 +141,18 @@ function process {
 }
 export -f process
 
-time echo -e '1\n3\n4' | xargs -n 1 -P 5 -I{} bash -c 'process {}'
+time echo -e '1\n3\n4' | xargs -n 1 -P 2 -I{} bash -c 'process {}'
 ```
 
 ```
 sleeping 1
 sleeping 3
-sleeping 4
 waking up (1)
 
-real	0m1.004s
+real	0m1.003s
 user	0m0.000s
 sys	0m0.000s
+sleeping 4
 waking up (3)
 
 real	0m3.002s
@@ -164,7 +164,7 @@ real	0m4.003s
 user	0m0.000s
 sys	0m0.000s
 
-real	0m4.011s
+real	0m5.019s
 user	0m0.000s
 sys	0m0.000s
 ```
