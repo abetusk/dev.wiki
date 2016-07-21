@@ -99,11 +99,36 @@ $ bgzip --stdout --offset 100 --size 32 inp.txt.gz
 #!/bin/bash
 function process {
   z=$1
-  echo $z
+  time ( echo sleeping $z && sleep $z && echo waking up "($z)" )
 }
 export -f process
 
-echo -e 'cats\nsloths\nkoalas' | parallel --max-procs 5 process {}
+time echo -e '1\n3\n4' | parallel --max-procs 5 process {}
+```
+
+```
+sleeping 1
+waking up (1)
+
+real	0m1.002s
+user	0m0.000s
+sys	0m0.000s
+sleeping 3
+waking up (3)
+
+real	0m3.002s
+user	0m0.000s
+sys	0m0.000s
+sleeping 4
+waking up (4)
+
+real	0m4.002s
+user	0m0.000s
+sys	0m0.000s
+
+real	0m4.478s
+user	0m0.144s
+sys	0m0.056s
 ```
 
 ### xargs (parallel)
@@ -112,10 +137,35 @@ echo -e 'cats\nsloths\nkoalas' | parallel --max-procs 5 process {}
 #!/bin/bash
 function process {
   z=$1
-  echo $z
+  time ( echo sleeping $z && sleep $z && echo waking up "($z)" )
 }
 export -f process
 
-echo -e 'cats\nkoalas\nsloths' | xargs -n 1 -P 5 -I{} bash -c 'process {}'
+time echo -e '1\n3\n4' | xargs -n 1 -P 5 -I{} bash -c 'process {}'
+```
+
+```
+sleeping 1
+sleeping 3
+sleeping 4
+waking up (1)
+
+real	0m1.004s
+user	0m0.000s
+sys	0m0.000s
+waking up (3)
+
+real	0m3.002s
+user	0m0.000s
+sys	0m0.000s
+waking up (4)
+
+real	0m4.003s
+user	0m0.000s
+sys	0m0.000s
+
+real	0m4.011s
+user	0m0.000s
+sys	0m0.000s
 ```
 ###### 2016-01-23
