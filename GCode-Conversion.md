@@ -20,7 +20,7 @@ sudo apt-get install pstoedit librsvg2-bin
 
 The following is an example script to convert an input SVG file into RS724 GCode:
 
-```
+```bash
 #!/bin/bash
 
 name=`basename $1 .svg`
