@@ -6,3 +6,4 @@ h1. dev
 * "ffmpeg Notes":ffmpeg-notes
 * "Unix-y Notes":Unix-y-notes
 * "Lattice Reduction Notes":lattice-reduction
+* "PS/SVG to GCode Conversion":GCode-Conversion
