@@ -32,7 +32,7 @@ pstoedit -f gcode $name.ps $name.ngc
 I've written a script to do simple substitution (no nested expressions, no non-trivial functions,
 run at your own risk):
 
-```
+```python
 #!/usr/bin/python
 #
 # regexp substitution of variables.
