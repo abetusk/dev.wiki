@@ -2,10 +2,10 @@ GCode Conversion Tools
 ---
 
 At one point, I had good success with an Inkscape plugin called [Gcodetools](http://www.cnc-club.ru/forum/viewtopic.php?t=35) but
-it seems to have succumed to bit-rot and doesn't work on my current Ubuntu installation (16.04).
+it seems to have succumbed to bit-rot and doesn't work on my current Ubuntu installation (16.04).
 
 I'm settling on a rough toolchain that takes some base format (PostScript/PDF/SVG/etc.), converts
-to RS274 GCocde and then converts to something simpler.
+to `RS274` GCocde and then converts to something simpler.
 
 Some tools of relevance are:
 
