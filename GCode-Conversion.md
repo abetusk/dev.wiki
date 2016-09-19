@@ -39,6 +39,8 @@ run at your own risk):
 # Uses Python's "eval" to evaluate interior
 # after variable substitution.
 #
+# Source is copyright Abram Connelly, provided under the AGPLv3 license
+#
 import sys
 import re
 
