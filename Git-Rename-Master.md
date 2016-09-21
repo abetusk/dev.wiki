@@ -22,3 +22,6 @@ the following commands will now work:
 git push --delete origin master   # delete remote master
 git remote prune origin           # delete the remote tracking branch
 ```
+
+###### 2016-09-21
+
