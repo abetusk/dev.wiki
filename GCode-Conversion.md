@@ -1,11 +1,11 @@
-GCocde Conversion Tools
+GCode Conversion Tools
 ---
 
 At one point, I had good success with an Inkscape plugin called [Gcodetools](http://www.cnc-club.ru/forum/viewtopic.php?t=35) but
-it seems to have succumed to bit-rot and doesn't work on my current Ubuntu installation (16.04).
+it seems to have succumbed to bit-rot and doesn't work on my current Ubuntu installation (16.04).
 
 I'm settling on a rough toolchain that takes some base format (PostScript/PDF/SVG/etc.), converts
-to RS274 GCocde and then converts to something simpler.
+to `RS274` GCocde and then converts to something simpler.
 
 Some tools of relevance are:
 
@@ -20,7 +20,7 @@ sudo apt-get install pstoedit librsvg2-bin
 
 The following is an example script to convert an input SVG file into RS724 GCode:
 
-```
+```bash
 #!/bin/bash
 
 name=`basename $1 .svg`
@@ -32,12 +32,14 @@ pstoedit -f gcode $name.ps $name.ngc
 I've written a script to do simple substitution (no nested expressions, no non-trivial functions,
 run at your own risk):
 
-```
+```python
 #!/usr/bin/python
 #
 # regexp substitution of variables.
 # Uses Python's "eval" to evaluate interior
 # after variable substitution.
+#
+# Source is copyright Abram Connelly, provided under the AGPLv3 license
 #
 import sys
 import re
